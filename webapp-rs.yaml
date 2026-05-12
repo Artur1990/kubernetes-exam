@@ -1,0 +1,58 @@
+apiVersion: v1
+items:
+- apiVersion: apps/v1
+  kind: ReplicaSet
+  metadata:
+    annotations:
+      deployment.kubernetes.io/desired-replicas: "5"
+      deployment.kubernetes.io/max-replicas: "7"
+      deployment.kubernetes.io/revision: "1"
+    creationTimestamp: "2026-05-12T09:38:27Z"
+    generation: 2
+    labels:
+      app: webapp
+      pod-template-hash: c89577dd5
+    name: webapp-c89577dd5
+    namespace: default
+    ownerReferences:
+    - apiVersion: apps/v1
+      blockOwnerDeletion: true
+      controller: true
+      kind: Deployment
+      name: webapp
+      uid: 319dd7c5-0f4c-4434-b472-0a39c7bbbf00
+    resourceVersion: "21767"
+    uid: e1f49a58-116d-4d1a-9ce0-2c3efa8fa86e
+  spec:
+    replicas: 5
+    selector:
+      matchLabels:
+        app: webapp
+        pod-template-hash: c89577dd5
+    template:
+      metadata:
+        labels:
+          app: webapp
+          pod-template-hash: c89577dd5
+      spec:
+        containers:
+        - image: nginx
+          imagePullPolicy: Always
+          name: nginx
+          resources: {}
+          terminationMessagePath: /dev/termination-log
+          terminationMessagePolicy: File
+        dnsPolicy: ClusterFirst
+        restartPolicy: Always
+        schedulerName: default-scheduler
+        securityContext: {}
+        terminationGracePeriodSeconds: 30
+  status:
+    availableReplicas: 5
+    fullyLabeledReplicas: 5
+    observedGeneration: 2
+    readyReplicas: 5
+    replicas: 5
+kind: List
+metadata:
+  resourceVersion: ""

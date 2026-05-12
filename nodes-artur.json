@@ -1,0 +1,320 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Node",
+            "metadata": {
+                "annotations": {
+                    "node.alpha.kubernetes.io/ttl": "0",
+                    "volumes.kubernetes.io/controller-managed-attach-detach": "true"
+                },
+                "creationTimestamp": "2026-05-12T06:28:08Z",
+                "labels": {
+                    "beta.kubernetes.io/arch": "amd64",
+                    "beta.kubernetes.io/os": "linux",
+                    "kubernetes.io/arch": "amd64",
+                    "kubernetes.io/hostname": "docker-desktop",
+                    "kubernetes.io/os": "linux",
+                    "node-role.kubernetes.io/control-plane": "",
+                    "node.kubernetes.io/exclude-from-external-load-balancers": ""
+                },
+                "name": "docker-desktop",
+                "resourceVersion": "2906",
+                "uid": "313e4435-0ed8-4aba-bd14-0ab449f04957"
+            },
+            "spec": {},
+            "status": {
+                "addresses": [
+                    {
+                        "address": "192.168.65.3",
+                        "type": "InternalIP"
+                    },
+                    {
+                        "address": "docker-desktop",
+                        "type": "Hostname"
+                    }
+                ],
+                "allocatable": {
+                    "cpu": "24",
+                    "ephemeral-storage": "972991057538",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "16154672Ki",
+                    "pods": "110"
+                },
+                "capacity": {
+                    "cpu": "24",
+                    "ephemeral-storage": "1055762868Ki",
+                    "hugepages-1Gi": "0",
+                    "hugepages-2Mi": "0",
+                    "memory": "16257072Ki",
+                    "pods": "110"
+                },
+                "conditions": [
+                    {
+                        "lastHeartbeatTime": "2026-05-12T06:50:35Z",
+                        "lastTransitionTime": "2026-05-12T06:28:08Z",
+                        "message": "kubelet has sufficient memory available",
+                        "reason": "KubeletHasSufficientMemory",
+                        "status": "False",
+                        "type": "MemoryPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-05-12T06:50:35Z",
+                        "lastTransitionTime": "2026-05-12T06:28:08Z",
+                        "message": "kubelet has no disk pressure",
+                        "reason": "KubeletHasNoDiskPressure",
+                        "status": "False",
+                        "type": "DiskPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-05-12T06:50:35Z",
+                        "lastTransitionTime": "2026-05-12T06:28:08Z",
+                        "message": "kubelet has sufficient PID available",
+                        "reason": "KubeletHasSufficientPID",
+                        "status": "False",
+                        "type": "PIDPressure"
+                    },
+                    {
+                        "lastHeartbeatTime": "2026-05-12T06:50:35Z",
+                        "lastTransitionTime": "2026-05-12T06:28:08Z",
+                        "message": "kubelet is posting ready status",
+                        "reason": "KubeletReady",
+                        "status": "True",
+                        "type": "Ready"
+                    }
+                ],
+                "daemonEndpoints": {
+                    "kubeletEndpoint": {
+                        "Port": 10250
+                    }
+                },
+                "images": [
+                    {
+                        "names": [
+                            "postgres@sha256:2586e2a95d1c9b31cb2967feb562948f7d364854453d703039b6efa45fe48417",
+                            "postgres:16"
+                        ],
+                        "sizeBytes": 641422880
+                    },
+                    {
+                        "names": [
+                            "docker/desktop-kubernetes@sha256:12d6673564e0fe61061b27445d41c457f45495fd98e0e5366b7701ffd8ba68ed",
+                            "docker/desktop-kubernetes:kubernetes-v1.34.1-cni-v1.7.1-critools-v1.33.0-cri-dockerd-v0.3.20-1-debian"
+                        ],
+                        "sizeBytes": 591999472
+                    },
+                    {
+                        "names": [
+                            "trading-dashboard-backend@sha256:a34130f3fd14833a871b1ab9a9738e27048876ea34528acdef5b80be7e0e8b4a",
+                            "trading-dashboard-backend:latest"
+                        ],
+                        "sizeBytes": 312444110
+                    },
+                    {
+                        "names": [
+                            "trading-dashboard-signal-worker@sha256:8c0b89d2135a71931554be6c617fffa77d7a376fbcbc31c80eccba706665f41d",
+                            "trading-dashboard-signal-worker:latest"
+                        ],
+                        "sizeBytes": 312418296
+                    },
+                    {
+                        "names": [
+                            "newcoin-bot@sha256:13b11e6cbc952fbe1ca39bdf2671384effbc98cf784a8bb2002799a48f92d297",
+                            "newcoin-bot:latest"
+                        ],
+                        "sizeBytes": 297235354
+                    },
+                    {
+                        "names": [
+                            "averagecoin-bot@sha256:e176bdc2c748ddedd7f2d699429a358a2b4c5c83591b4241b7a93f25d3070e96",
+                            "averagecoin-bot:latest"
+                        ],
+                        "sizeBytes": 297209308
+                    },
+                    {
+                        "names": [
+                            "shitcoin_glass-app-dev@sha256:dbf028b58530583ec4f4154d1faa9498aa845a5882be42bf4838591b1eef1cf4",
+                            "shitcoin_glass-app-dev:latest"
+                        ],
+                        "sizeBytes": 287172958
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/etcd@sha256:e36c081683425b5b3bc1425bc508b37e7107bb65dfa9367bf5a80125d431fa19",
+                            "registry.k8s.io/etcd:3.6.4-0"
+                        ],
+                        "sizeBytes": 272543009
+                    },
+                    {
+                        "names": [
+                            "revvolume-api@sha256:49c98559628c9e745996284c09e06f0f927d46f490c611089e95e85c5088f72f",
+                            "revvolume-api:latest"
+                        ],
+                        "sizeBytes": 246796721
+                    },
+                    {
+                        "names": [
+                            "onecoin-onecoin@sha256:7a3c31caceef66a4787ddd2149b7632b83f7dc5bfa4d87bfb510cc29d8aaded6",
+                            "onecoin-onecoin:latest"
+                        ],
+                        "sizeBytes": 243206730
+                    },
+                    {
+                        "names": [
+                            "uct_coin-price-alert@sha256:a6e8d5d9bf54968a8f9577cc96ee80633e1a29b2e68215107ddeaf950592366e",
+                            "uct_coin-price-alert:latest"
+                        ],
+                        "sizeBytes": 194680839
+                    },
+                    {
+                        "names": [
+                            "node@sha256:b88333c42c23fbd91596ebd7fd10de239cedab9617de04142dde7315e3bc0afa",
+                            "node:20-alpine"
+                        ],
+                        "sizeBytes": 193570838
+                    },
+                    {
+                        "names": [
+                            "python@sha256:9358444059ed78e2975ada2c189f1c1a3144a5dab6f35bff8c981afb38946634",
+                            "python:3.11-slim"
+                        ],
+                        "sizeBytes": 188427619
+                    },
+                    {
+                        "names": [
+                            "redis@sha256:a5995dfdf108997f8a7c9587f54fad5e94ed5848de5236a6b28119e99efd67e0",
+                            "redis:7"
+                        ],
+                        "sizeBytes": 175314645
+                    },
+                    {
+                        "names": [
+                            "redis@sha256:d146f83b1e0f02fc27c26a50cee39338c736674c5959db84363e6ae3cd9e02d2",
+                            "redis:alpine"
+                        ],
+                        "sizeBytes": 134471454
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/kube-apiserver@sha256:b9d7c117f8ac52bed4b13aeed973dc5198f9d93a926e6fe9e0b384f155baa902",
+                            "registry.k8s.io/kube-apiserver:v1.34.1"
+                        ],
+                        "sizeBytes": 118376852
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/kube-proxy@sha256:913cc83ca0b5588a81d86ce8eedeb3ed1e9c1326e81852a1ea4f622b74ff749a",
+                            "registry.k8s.io/kube-proxy:v1.34.1"
+                        ],
+                        "sizeBytes": 101652343
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/kube-controller-manager@sha256:2bf47c1b01f51e8963bf2327390883c9fa4ed03ea1b284500a2cba17ce303e89",
+                            "registry.k8s.io/kube-controller-manager:v1.34.1"
+                        ],
+                        "sizeBytes": 101097507
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/coredns/coredns@sha256:e8c262566636e6bc340ece6473b0eed193cad045384401529721ddbe6463d31c",
+                            "registry.k8s.io/coredns/coredns:v1.12.1"
+                        ],
+                        "sizeBytes": 100710604
+                    },
+                    {
+                        "names": [
+                            "cloudflare/cloudflared@sha256:6b599ca3e974349ead3286d178da61d291961182ec3fe9c505e1dd02c8ac31b0",
+                            "cloudflare/cloudflared:latest"
+                        ],
+                        "sizeBytes": 96160210
+                    },
+                    {
+                        "names": [
+                            "trading-dashboard-frontend@sha256:f600d3c076841346eb8eb6973a51d71ca604acadd6369fda68360d9af3ccfd49",
+                            "trading-dashboard-frontend:latest"
+                        ],
+                        "sizeBytes": 93923711
+                    },
+                    {
+                        "names": [
+                            "nginx@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de",
+                            "nginx:alpine"
+                        ],
+                        "sizeBytes": 93471802
+                    },
+                    {
+                        "names": [
+                            "docker/desktop-storage-provisioner@sha256:57d2b6ad1c6f61b983dc954782987b8843d0f5dbcf6210ada8985347853ea7a3",
+                            "docker/desktop-storage-provisioner:v3.0"
+                        ],
+                        "sizeBytes": 80282194
+                    },
+                    {
+                        "names": [
+                            "revvolume-frontend@sha256:a26516ea6a1e19f4f700c4bc6ebfc237bef6313e7dfdd3d28dbdf062031471fa",
+                            "revvolume-frontend:latest"
+                        ],
+                        "sizeBytes": 73690862
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/kube-scheduler@sha256:6e9fbc4e25a576483e6a233976353a66e4d77eb5d0530e9118e94b7d46fb3500",
+                            "registry.k8s.io/kube-scheduler:v1.34.1"
+                        ],
+                        "sizeBytes": 73503501
+                    },
+                    {
+                        "names": [
+                            "redis@sha256:6ab0b6e7381779332f97b8ca76193e45b0756f38d4c0dcda72dbb3c32061ab99",
+                            "redis:7-alpine"
+                        ],
+                        "sizeBytes": 57816288
+                    },
+                    {
+                        "names": [
+                            "docker/desktop-vpnkit-controller@sha256:bdaff3408b1c9ebe26723a9594f4390e5edc84f164f75cecec51b11188e054a2",
+                            "docker/desktop-vpnkit-controller:v4.0"
+                        ],
+                        "sizeBytes": 52620979
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/pause@sha256:278fb9dbcca9518083ad1e11276933a2e96f23de604a3a08cc3c80002767d24c",
+                            "registry.k8s.io/pause:3.10.1"
+                        ],
+                        "sizeBytes": 1059418
+                    },
+                    {
+                        "names": [
+                            "registry.k8s.io/pause@sha256:ee6521f290b2168b6e0935a181d4cff9be1ac3f505666ef0e3c98fae8199917a",
+                            "registry.k8s.io/pause:3.10"
+                        ],
+                        "sizeBytes": 1059339
+                    }
+                ],
+                "nodeInfo": {
+                    "architecture": "amd64",
+                    "bootID": "79edffb3-7dce-4091-8c38-2485c62e682e",
+                    "containerRuntimeVersion": "docker://29.2.1",
+                    "kernelVersion": "6.6.114.1-microsoft-standard-WSL2",
+                    "kubeProxyVersion": "",
+                    "kubeletVersion": "v1.34.1",
+                    "machineID": "5fda50de62f54e688bc5ab96dac4d1a6",
+                    "operatingSystem": "linux",
+                    "osImage": "Docker Desktop",
+                    "swap": {
+                        "capacity": 4294967296
+                    },
+                    "systemUUID": "5fda50de62f54e688bc5ab96dac4d1a6"
+                }
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}
